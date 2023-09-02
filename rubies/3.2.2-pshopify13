@@ -1,4 +1,4 @@
-# https://github.com/ruby/ruby/compare/ruby_3_2...Shopify:v3.2.2-pshopify12
+# https://github.com/ruby/ruby/compare/ruby_3_2...Shopify:v3.2.2-pshopify13
 
 # Based off `ruby_3_2`, with backports of:
 #   @byroot [ruby/set] Avoid the `block or return` pattern to save Proc allocations https://github.com/ruby/set/pull/29
